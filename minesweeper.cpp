@@ -12,11 +12,13 @@ enum State{
     Win,
 };
 
-const int rows=30;
-const int column=24;
-const int minesNum=160;
+//change here if needed
+const int rows=10;
+const int column=10;
+const int minesNum=10;
 const int end=(rows*column)-minesNum;
 
+//dont change these
 const int empty=0;
 const int mines=9;
 const int flag=11;
